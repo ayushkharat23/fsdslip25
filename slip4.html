@@ -1,0 +1,20 @@
+<html>
+<script>
+  window.onload = function () {
+
+    const colors = ["red", "blue", "green", "yellow", "orange"];
+    let i = 0;
+
+    function changeColor() {
+      document.body.style.backgroundColor = colors[i];
+      i++;
+      
+      if (i === colors.length) { i = 0; }
+      setTimeout(changeColor, 1000);
+    }
+    changeColor();
+
+  };
+</script>
+
+</html>
